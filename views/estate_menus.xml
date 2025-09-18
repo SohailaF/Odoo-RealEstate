@@ -1,0 +1,12 @@
+<odoo>
+    <menuitem id="estate_root_menu" name="Real Estate" web_icon="static\description\icon.png"/>
+    <menuitem id="property_menu_action" parent="estate_root_menu" action="property_action"/>
+
+
+
+    <menuitem id="type_menu_action" parent="estate_root_menu" action="estate_type_action"/>
+    <menuitem id="owners_menu_action" parent="estate_root_menu" action="owners_view_action"/>
+    <menuitem id="types_menu_action" parent="estate_root_menu" action="estate_tags_action"/>
+
+
+</odoo>

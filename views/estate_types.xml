@@ -1,0 +1,18 @@
+<odoo>
+    <record id="estate_type_action" model="ir.actions.act_window">
+        <field name="name">Type Action</field>
+        <field name="res_model">type</field>
+    </record>
+
+
+    <record id="estate_type_tree_view" model="ir.ui.view">
+        <field name="name">Type Tree</field>
+        <field name="model">type</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="property_types"/>
+                <field name="property_ids" widget="many2many"/>
+            </tree>
+        </field>
+    </record>
+</odoo>
